@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=newrelic/infrastructure-bundle:3.6.6
+ARG BASE_IMAGE=newrelic/infrastructure-bundle:3.6.7
 
 FROM $BASE_IMAGE AS base
 
