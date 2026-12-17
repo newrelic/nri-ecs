@@ -10,6 +10,12 @@ Unreleased section should follow
 
 ## Unreleased
 
+## v1.15.15 - 2026-12-17
+
+### ⛓️ Dependencies
+- Updated newrelic/infrastructure-bundle to v3.6.9 - [Changelog 🔗](https://github.com/newrelic/infrastructure-bundle/releases/tag/v3.6.9)
+- Updated golang patch version to v1.27.5
+
 ## v1.15.14 - 2026-11-18
 
 ### ⛓️ Dependencies
